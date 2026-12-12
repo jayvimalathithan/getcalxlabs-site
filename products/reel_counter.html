@@ -3,291 +3,98 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Calx Labs (OPC) Private Limited</title>
-  <meta name="description" content="Calx Labs (OPC) Private Limited builds privacy-focused mobile applications including Reel Counter, Snore Episodes, and Tabula." />
+  <title>Reel Counter — Calx Labs (OPC) Private Limited</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="../assets/css/style.css" />
+  <link rel="stylesheet" href="/assets/css/style.css" />
 </head>
 <body>
   <div id="calx-loader" class="loader-overlay" aria-hidden="true">
     <div class="loader-core">
       <div data-calx-logo="emblem"></div>
-      <div class="loader-brand">CALX LABS</div>
-      <div class="loader-bar"><span></span></div>
+      <div class="loader-brand">REEL COUNTER</div>
     </div>
   </div>
 
   <header class="site-header">
     <div class="container nav-wrap">
-      <a href="index.html" class="brand-lockup" aria-label="Calx Labs Home">
+      <a href="/index.html" class="brand-lockup" aria-label="Calx Labs Home">
         <div data-calx-logo="badge"></div>
         <div class="brand-text">
           <span class="brand-title">CALX LABS</span>
           <span class="brand-sub">(OPC) PRIVATE LIMITED</span>
         </div>
       </a>
-
-      <button class="nav-toggle" aria-label="Toggle Menu" aria-expanded="false">
-        <span></span><span></span><span></span>
-      </button>
-
+      <button class="nav-toggle" aria-label="Toggle Menu" aria-expanded="false"><span></span><span></span><span></span></button>
       <nav class="site-nav" id="siteNav">
-        <a href="#home">Home</a>
+        <a href="/index.html">Home</a>
         <div class="nav-dropdown">
-          <button class="nav-drop-btn" type="button">
-            Products
-            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M6 9l6 6 6-6"/></svg>
-          </button>
+          <button class="nav-drop-btn" type="button">Products <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M6 9l6 6 6-6"/></svg></button>
           <div class="nav-drop-menu">
-            <a href="products/reel_counter.html">
-              <strong>Reel Counter</strong>
-              <span>Short-form awareness &amp; focus controls</span>
-            </a>
-            <a href="products/snore_episodes.html">
-              <strong>Snore Episodes</strong>
-              <span>Overnight snore episode &amp; intensity tracker</span>
-            </a>
-            <a href="products/tabula.html">
-              <strong>Tabula</strong>
-              <span>Everyday personal expense &amp; receipt tracker</span>
-            </a>
+            <a href="/products/reel_counter.html"><strong>Reel Counter</strong><span>Short-form awareness &amp; focus controls</span></a>
+            <a href="/products/snore_episodes.html"><strong>Snore Episodes</strong><span>Overnight snore episode &amp; intensity tracker</span></a>
+            <a href="/products/tabula.html"><strong>Tabula</strong><span>Everyday personal expense &amp; receipt tracker</span></a>
           </div>
         </div>
-        <a href="#about">About</a>
-        <div class="nav-dropdown">
-          <button class="nav-drop-btn" type="button">
-            Privacy Policies
-            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M6 9l6 6 6-6"/></svg>
-          </button>
-          <div class="nav-drop-menu">
-            <a href="privacy_reel_counter.html">
-              <strong>Reel Counter Privacy</strong>
-              <span>Privacy policy for Reel Counter</span>
-            </a>
-            <a href="privacy_snore_episodes.html">
-              <strong>Snore Episodes Privacy</strong>
-              <span>Privacy policy for Snore Episodes</span>
-            </a>
-            <a href="privacy_tabula.html">
-              <strong>Tabula Privacy</strong>
-              <span>Privacy policy for Tabula</span>
-            </a>
-          </div>
-        </div>
-        <a href="#contact" class="nav-cta">Contact</a>
+        <a href="/privacy_reel_counter.html">Privacy Policy</a>
+        <a href="/index.html#contact" class="nav-cta">Support</a>
       </nav>
     </div>
   </header>
 
-  <main id="home">
-    <section class="hero">
-      <div class="hero-glow hero-glow-1"></div>
-      <div class="hero-glow hero-glow-2"></div>
-      <div class="container hero-grid">
-        <div class="hero-copy" data-reveal>
-          <div class="pill-badge">
-            <span class="pulse-dot"></span>
-            Calx Labs • Chennai, India
-          </div>
-          <h1>Focused mobile software built for clarity &amp; everyday control.</h1>
+  <main class="product-detail-page">
+    <section class="product-hero">
+      <div class="container product-hero-grid">
+        <div data-reveal>
+          <a href="/index.html#products" class="back-crumb">&larr; All Products</a>
+          <span class="eyebrow">DIGITAL WELLBEING &amp; FOCUS</span>
+          <h1>Reel Counter</h1>
           <p class="hero-lead">
-            <strong>CALX LABS (OPC) PRIVATE LIMITED</strong> creates practical, privacy-respecting mobile applications designed around your time, personal data, and daily routines.
+            Stay aware of short-form video habits with a floating counter, optional active session timer, Shorts blocking controls, and unlock challenges.
           </p>
           <div class="hero-actions">
-            <a href="#products" class="btn btn-primary">Explore Our Products</a>
-            <a href="#about" class="btn btn-ghost">About Calx Labs</a>
-          </div>
-          <div class="hero-metrics">
-            <div class="metric-item">
-              <strong>3</strong>
-              <span>Mobile Applications</span>
-            </div>
-            <div class="metric-item">
-              <strong>Privacy</strong>
-              <span>Respectful Data Practices</span>
-            </div>
-            <div class="metric-item">
-              <strong>Clear</strong>
-              <span>Focused Daily Utilities</span>
-            </div>
+            <a href="/privacy_reel_counter.html" class="btn btn-primary">Read Privacy Policy</a>
+            <a href="/products/reel_counter.html#gallery" class="btn btn-ghost">View Screenshots</a>
           </div>
         </div>
-
-        <div class="hero-visual" data-reveal>
-          <div class="orb-card">
-            <div data-calx-logo="emblem"></div>
-            <div class="orb-caption">
-              <span class="orb-tag">φ = 1.618 • FIBONACCI GROWTH</span>
-              <p>Thoughtful tools shaped by mathematical proportion and forward momentum.</p>
-            </div>
-          </div>
+        <div class="feature-summary-card" data-reveal>
+          <h3>Key Highlights</h3>
+          <ul class="check-list">
+            <li>Floating counter pill with customizable size and optional session timer</li>
+            <li>YouTube Shorts blocking with temporary pause choices</li>
+            <li>Daily, weekly, monthly, and yearly viewing summaries</li>
+            <li>Mini-game unlock challenges before turning off blocks</li>
+            <li>Home-screen widget support</li>
+          </ul>
         </div>
       </div>
     </section>
 
-    <section id="products" class="section">
+    <section id="gallery" class="section">
       <div class="container">
         <div class="section-head" data-reveal>
-          <span class="eyebrow">OUR PRODUCTS</span>
-          <h2>Applications built for daily focus, sleep &amp; expenses</h2>
-          <p>Explore our three mobile products and their dedicated privacy documentation.</p>
+          <span class="eyebrow">SCREENSHOTS</span>
+          <h2>Reel Counter Gallery</h2>
+          <p>Tap any screenshot to view full size.</p>
         </div>
-
-        <div class="product-grid">
-          <article class="product-card" data-reveal>
-            <div class="product-thumb">
-              <img src="assets/screenshots/ReelCounter_screenshots/1.jpeg" alt="Reel Counter app screenshot" loading="lazy" />
-              <span class="status-pill">Digital Wellbeing</span>
-            </div>
-            <div class="product-body">
-              <h3>Reel Counter</h3>
-              <p>Helps you stay mindful of short-form video viewing with live counters, session timers, Shorts blocking controls, and unlock challenges.</p>
-              <ul class="tag-list">
-                <li>View &amp; Session Tracking</li>
-                <li>Shorts Controls</li>
-                <li>Limit Alerts</li>
-              </ul>
-              <div class="card-footer">
-                <a href="products/reel_counter.html" class="btn btn-primary btn-sm">View Product</a>
-                <a href="privacy_reel_counter.html" class="text-link">Privacy Policy</a>
-              </div>
-            </div>
-          </article>
-
-          <article class="product-card" data-reveal>
-            <div class="product-thumb">
-              <img src="assets/screenshots/SnoreEpisodes_Screenshots/1.jpeg" alt="Snore Episodes app screenshot" loading="lazy" />
-              <span class="status-pill">Sleep &amp; Wellness</span>
-            </div>
-            <div class="product-body">
-              <h3>Snore Episodes: Count &amp; Duration</h3>
-              <p>Tracks nightly snoring episodes, episode counts, duration summaries, and sound intensity charts to give clear overnight insights.</p>
-              <ul class="tag-list">
-                <li>Episode Count</li>
-                <li>Duration Insights</li>
-                <li>Intensity Charts</li>
-              </ul>
-              <div class="card-footer">
-                <a href="products/snore_episodes.html" class="btn btn-primary btn-sm">View Product</a>
-                <a href="privacy_snore_episodes.html" class="text-link">Privacy Policy</a>
-              </div>
-            </div>
-          </article>
-
-          <article class="product-card" data-reveal>
-            <div class="product-thumb">
-              <img src="assets/screenshots/Tabula_Screenshots/1.jpeg" alt="Tabula app screenshot" loading="lazy" />
-              <span class="status-pill">Personal Finance</span>
-            </div>
-            <div class="product-body">
-              <h3>Tabula</h3>
-              <p>A clean personal expense tracker featuring quick entry, receipt scanning, voice input, recurring reminders, app lock, and report exports.</p>
-              <ul class="tag-list">
-                <li>Expense Tracking</li>
-                <li>Receipt &amp; Voice Entry</li>
-                <li>Report Exports</li>
-              </ul>
-              <div class="card-footer">
-                <a href="products/tabula.html" class="btn btn-primary btn-sm">View Product</a>
-                <a href="privacy_tabula.html" class="text-link">Privacy Policy</a>
-              </div>
-            </div>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section id="about" class="section section-alt">
-      <div class="container about-grid">
-        <div class="about-copy" data-reveal>
-          <span class="eyebrow">ABOUT CALX LABS</span>
-          <h2>Practical software with clear boundaries</h2>
-          <p>
-            <strong>CALX LABS (OPC) PRIVATE LIMITED</strong> is an independent software company incorporated in India and based in Chennai, Tamil Nadu. We focus on creating useful, distraction-light applications for everyday needs.
-          </p>
-          <p>
-            We keep our products straightforward: clear features, transparent app permissions, and straightforward data controls so users always know how their apps behave.
-          </p>
-          <div class="entity-box">
-            <div><strong>Legal Entity:</strong> CALX LABS (OPC) PRIVATE LIMITED</div>
-            <div><strong>CIN:</strong> U62011TN2026OPC200116</div>
-            <div><strong>Registered Office:</strong> C8, Nest Craft, Karanai Main Road, Arasankazhani, Sithalapakkam, Chennai, Tamil Nadu 600126, India</div>
-          </div>
-        </div>
-
-        <div class="pillars-grid" data-reveal>
-          <div class="pillar-card">
-            <div class="pillar-num">01</div>
-            <h4>Purpose-Built Tools</h4>
-            <p>Focused applications designed around one clear job rather than cluttered features.</p>
-          </div>
-          <div class="pillar-card">
-            <div class="pillar-num">02</div>
-            <h4>Transparent Permissions</h4>
-            <p>Each app requests only the permissions needed for its core features, explained clearly in its privacy policy.</p>
-          </div>
-          <div class="pillar-card">
-            <div class="pillar-num">03</div>
-            <h4>Direct Support</h4>
-            <p>Straightforward communication for questions, feedback, or data-related requests.</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section id="contact" class="section">
-      <div class="container">
-        <div class="contact-banner" data-reveal>
-          <div>
-            <span class="eyebrow">SUPPORT &amp; INQUIRIES</span>
-            <h2>Get in touch with Calx Labs</h2>
-            <p>Have a question about Reel Counter, Snore Episodes, or Tabula? Send us a message.</p>
-            <div class="contact-meta">
-              <a href="mailto:getcalxlabs@gmail.com" class="contact-chip">getcalxlabs@gmail.com</a>
-              <span class="contact-chip">Sithalapakkam, Chennai 600126, TN, India</span>
-            </div>
-          </div>
-          <form class="contact-form" id="contactForm">
-            <input type="text" name="name" placeholder="Your Name" required />
-            <input type="email" name="email" placeholder="Your Email" required />
-            <select name="product">
-              <option value="General">General Inquiry</option>
-              <option value="Reel Counter">Reel Counter Support</option>
-              <option value="Snore Episodes">Snore Episodes Support</option>
-              <option value="Tabula">Tabula Support</option>
-            </select>
-            <textarea name="message" rows="3" placeholder="How can we help?" required></textarea>
-            <button type="submit" class="btn btn-primary">Send Message</button>
-            <p class="form-note" id="formStatus"></p>
-          </form>
-        </div>
+        <div class="screenshot-grid" data-gallery="ReelCounter_screenshots" data-count="16"></div>
       </div>
     </section>
   </main>
 
+  <div class="lightbox" id="lightbox" aria-hidden="true">
+    <button class="lightbox-close" id="lightboxClose" aria-label="Close">&times;</button>
+    <img id="lightboxImg" src="" alt="Expanded app screenshot" />
+  </div>
+
   <footer class="site-footer">
-    <div class="container footer-grid">
-      <div>
-        <div class="footer-brand">CALX LABS (OPC) PRIVATE LIMITED</div>
-        <p class="footer-addr">C8, Nest Craft, Karanai Main Road, Arasankazhani, Sithalapakkam, Chennai, Tamil Nadu 600126, India</p>
-      </div>
-      <div class="footer-links">
-        <a href="products/reel_counter.html">Reel Counter</a>
-        <a href="products/snore_episodes.html">Snore Episodes</a>
-        <a href="products/tabula.html">Tabula</a>
-        <a href="privacy_reel_counter.html">Reel Counter Privacy</a>
-        <a href="privacy_snore_episodes.html">Snore Episodes Privacy</a>
-        <a href="privacy_tabula.html">Tabula Privacy</a>
-      </div>
-    </div>
     <div class="container footer-bottom">
-      <span>&copy; 2026 CALX LABS (OPC) PRIVATE LIMITED. All rights reserved.</span>
-      <span>getcalxlabs.com</span>
+      <span>&copy; 2026 CALX LABS (OPC) PRIVATE LIMITED.</span>
+      <a href="/privacy_reel_counter.html">Reel Counter Privacy Policy</a>
     </div>
   </footer>
 
-  <script src="../assets/js/site.js"></script>
+  <script src="/assets/js/site.js"></script>
 </body>
 </html>

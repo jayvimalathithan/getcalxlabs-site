@@ -110,6 +110,21 @@
           siteNav.classList.toggle("open");
         });
       }
+
+      document.querySelectorAll(".nav-dropdown").forEach((drop) => {
+        const btn = drop.querySelector(".nav-drop-btn");
+        if (btn) {
+          btn.addEventListener("click", (e) => {
+            e.preventDefault();
+            e.stopPropagation();
+            drop.classList.toggle("open");
+          });
+        }
+      });
+
+      document.addEventListener("click", () => {
+        document.querySelectorAll(".nav-dropdown.open").forEach((d) => d.classList.remove("open"));
+      });
     } catch (_) {}
   }
 
@@ -150,7 +165,7 @@
           card.className = "shot-card";
 
           const img = document.createElement("img");
-          img.src = `../assets/screenshots/${folder}/${i}.jpeg`;
+          img.src = `/assets/screenshots/${folder}/${i}.jpeg`;
           img.alt = `${folder.replace("_", " ")} screenshot ${i}`;
           img.loading = "lazy";
 
@@ -215,13 +230,12 @@
     initReveals();
     initGallery();
     initContactForm();
-    setTimeout(dismissLoader, 550);
+    setTimeout(dismissLoader, 500);
   });
 
   window.addEventListener("load", () => {
-    setTimeout(dismissLoader, 200);
+    setTimeout(dismissLoader, 150);
   });
 
-  // Hard fallback so the loader never stays stuck
-  setTimeout(dismissLoader, 1800);
+  setTimeout(dismissLoader, 1500);
 })();
