@@ -12,22 +12,15 @@
 <body>
   <div id="calx-loader" class="loader-overlay" aria-hidden="true">
     <div class="loader-core">
-      <svg class="loader-svg" viewBox="0 0 120 120" width="84" height="84" fill="none">
-        <path class="fibo-path" d="M60 66 C56 66 54 63 54 60 C54 55 58 51 63 51 C70 51 76 57 76 64 C76 74 68 82 58 82 C44 82 33 71 33 57 C33 40 47 26 64 26 C78 26 90 34 95 45" stroke="#6366F1" stroke-width="4" stroke-linecap="round" />
-        <path class="arrow-path" d="M74 44 L96 22 M96 22 L80 22 M96 22 L96 38" stroke="#F59E0B" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
-      </svg>
+      <div data-calx-logo="emblem"></div>
       <div class="loader-brand">SNORE EPISODES</div>
     </div>
   </div>
 
   <header class="site-header">
     <div class="container nav-wrap">
-      <a href="../index.html" class="brand-lockup">
-        <svg class="brand-logo" viewBox="0 0 64 64" width="38" height="38" fill="none">
-          <rect x="3" y="3" width="58" height="58" rx="16" fill="#0F172A" stroke="#38BDF8" stroke-width="2.5" />
-          <path d="M31 35 C29 35 28 33.5 28 31.5 C28 28.5 30.5 26 33.5 26 C38 26 41.5 29.5 41.5 34 C41.5 40 36.5 45 30.5 45 C22 45 15.5 38 15.5 29.5 C15.5 19.5 23.5 11.5 33.5 11.5 C41 11.5 47.5 15.5 50.5 21.5" stroke="#38BDF8" stroke-width="3" stroke-linecap="round" />
-          <path d="M38 24 L51 11 M51 11 L41.5 11 M51 11 L51 20.5" stroke="#F59E0B" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
-        </svg>
+      <a href="../index.html" class="brand-lockup" aria-label="Calx Labs Home">
+        <div data-calx-logo="badge"></div>
         <div class="brand-text">
           <span class="brand-title">CALX LABS</span>
           <span class="brand-sub">(OPC) PRIVATE LIMITED</span>
@@ -39,12 +32,12 @@
         <div class="nav-dropdown">
           <button class="nav-drop-btn" type="button">Products <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M6 9l6 6 6-6"/></svg></button>
           <div class="nav-drop-menu">
-            <a href="reel_counter.html"><strong>Reel Counter</strong><span>Short-form friction &amp; screen awareness</span></a>
-            <a href="snore_episodes.html"><strong>Snore Episodes</strong><span>On-device overnight acoustic snore tracker</span></a>
-            <a href="tabula.html"><strong>Tabula</strong><span>Offline-first expense &amp; receipt OCR tracker</span></a>
+            <a href="reel_counter.html"><strong>Reel Counter</strong><span>Short-form awareness &amp; focus controls</span></a>
+            <a href="snore_episodes.html"><strong>Snore Episodes</strong><span>Overnight snore episode &amp; intensity tracker</span></a>
+            <a href="tabula.html"><strong>Tabula</strong><span>Everyday personal expense &amp; receipt tracker</span></a>
           </div>
         </div>
-        <a href="../privacy.html#snore-episodes">Privacy Policy</a>
+        <a href="../privacy_snore_episodes.html">Privacy Policy</a>
         <a href="../index.html#contact" class="nav-cta">Support</a>
       </nav>
     </div>
@@ -55,24 +48,23 @@
       <div class="container product-hero-grid">
         <div data-reveal>
           <a href="../index.html#products" class="back-crumb">&larr; All Products</a>
-          <span class="eyebrow">SLEEP ACOUSTICS &amp; WELLNESS</span>
+          <span class="eyebrow">SLEEP &amp; WELLNESS</span>
           <h1>Snore Episodes: Count &amp; Duration</h1>
           <p class="hero-lead">
-            Understand your nightly snoring patterns with completely offline acoustic detection. Powered by on-device TensorFlow Lite audio classification so overnight recordings never leave your phone.
+            Track overnight snoring episodes, view episode counts and durations, and inspect sound intensity charts at a glance.
           </p>
           <div class="hero-actions">
-            <a href="../privacy.html#snore-episodes" class="btn btn-primary">Read App Privacy Policy</a>
-            <a href="#gallery" class="btn btn-ghost">Browse Screenshots</a>
+            <a href="../privacy_snore_episodes.html" class="btn btn-primary">Read Privacy Policy</a>
+            <a href="#gallery" class="btn btn-ghost">View Screenshots</a>
           </div>
         </div>
         <div class="feature-summary-card" data-reveal>
-          <h3>Core Capabilities</h3>
+          <h3>Key Highlights</h3>
           <ul class="check-list">
-            <li>100% offline TensorFlow Lite acoustic snore detection</li>
-            <li>Multi-colored overnight snore intensity &amp; episode timeline charts</li>
-            <li>Exact episode count, duration breakdown, and session history</li>
-            <li>Audio playback &amp; local file management on-device</li>
-            <li>Zero cloud audio uploads or account sign-ups required</li>
+            <li>Overnight snore episode detection and total duration tracking</li>
+            <li>Color-coded intensity timeline charts</li>
+            <li>Session history and audio review controls</li>
+            <li>Clean, distraction-free sleep summary view</li>
           </ul>
         </div>
       </div>
@@ -81,9 +73,9 @@
     <section id="gallery" class="section">
       <div class="container">
         <div class="section-head" data-reveal>
-          <span class="eyebrow">APP INTERFACE</span>
-          <h2>Snore Episodes Screenshots</h2>
-          <p>Click any screenshot to inspect full screen.</p>
+          <span class="eyebrow">SCREENSHOTS</span>
+          <h2>Snore Episodes Gallery</h2>
+          <p>Tap any screenshot to view full size.</p>
         </div>
         <div class="screenshot-grid" data-gallery="SnoreEpisodes_Screenshots" data-count="9"></div>
       </div>
@@ -98,9 +90,10 @@
   <footer class="site-footer">
     <div class="container footer-bottom">
       <span>&copy; 2026 CALX LABS (OPC) PRIVATE LIMITED.</span>
-      <a href="../privacy.html#snore-episodes">Snore Episodes Privacy Policy</a>
+      <a href="../privacy_snore_episodes.html">Snore Episodes Privacy Policy</a>
     </div>
   </footer>
-  <script src="../assets/js/main.js"></script>
+
+  <script src="../assets/js/site.js"></script>
 </body>
 </html>
