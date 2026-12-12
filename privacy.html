@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — Calx Labs (OPC) Private Limited</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a href="index.html" class="brand-lockup">
+        <svg class="brand-logo" viewBox="0 0 64 64" width="38" height="38" fill="none">
+          <rect x="3" y="3" width="58" height="58" rx="16" fill="#0F172A" stroke="#38BDF8" stroke-width="2.5" />
+          <path d="M31 35 C29 35 28 33.5 28 31.5 C28 28.5 30.5 26 33.5 26 C38 26 41.5 29.5 41.5 34 C41.5 40 36.5 45 30.5 45 C22 45 15.5 38 15.5 29.5 C15.5 19.5 23.5 11.5 33.5 11.5 C41 11.5 47.5 15.5 50.5 21.5" stroke="#38BDF8" stroke-width="3" stroke-linecap="round" />
+          <path d="M38 24 L51 11 M51 11 L41.5 11 M51 11 L51 20.5" stroke="#F59E0B" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+        </svg>
+        <div class="brand-text">
+          <span class="brand-title">CALX LABS</span>
+          <span class="brand-sub">(OPC) PRIVATE LIMITED</span>
+        </div>
+      </a>
+      <nav class="site-nav" id="siteNav">
+        <a href="index.html">Home</a>
+        <a href="products/reel_counter.html">Reel Counter</a>
+        <a href="products/snore_episodes.html">Snore Episodes</a>
+        <a href="products/tabula.html">Tabula</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="legal-page">
+    <div class="container legal-container">
+      <span class="eyebrow">LEGAL &amp; TRANSPARENCY</span>
+      <h1>Privacy Policy</h1>
+      <p class="legal-meta">Effective Date: December 2026 • Publisher: <strong>CALX LABS (OPC) PRIVATE LIMITED</strong>, C8, Nest Craft, Karanai Main Road, Arasankazhani, Sithalapakkam, Chennai, Tamil Nadu 600126, India.</p>
+
+      <div class="policy-jump">
+        <a href="#reel-counter">Reel Counter</a>
+        <a href="#snore-episodes">Snore Episodes</a>
+        <a href="#tabula">Tabula</a>
+        <a href="#contact-privacy">Data Deletion &amp; Contact</a>
+      </div>
+
+      <section class="policy-block">
+        <h2>1. Overview</h2>
+        <p>
+          <strong>CALX LABS (OPC) PRIVATE LIMITED</strong> ("Calx Labs", "we", "our", or "us") builds privacy-first mobile applications. Across our products, core data processing and storage happen locally on your device. We do not sell personal data or harvest private app usage logs to external servers.
+        </p>
+      </section>
+
+      <section id="reel-counter" class="policy-block">
+        <h2>2. Reel Counter — Privacy Policy</h2>
+        <p><strong>Local Storage:</strong> Reel Counter records short-form video counts, active session durations, and user preferences strictly in a local SQLite database on your Android device.</p>
+        <p><strong>AccessibilityService API Disclosure:</strong> Reel Counter uses Android's <code>AccessibilityService</code> API solely to detect when supported short-form video feeds (such as YouTube Shorts or Instagram Reels) are open on screen so it can count watched items, display your floating counter/timer, and enforce user-configured Shorts blocking or limit popups. Screen text/node identifiers are inspected transiently in device memory to distinguish short-form feeds from regular screens and are never transmitted off your device or shared with third parties.</p>
+        <p><strong>Display Over Other Apps (Overlay):</strong> Used strictly to render the user-configurable floating count/timer pill and limit reminder dialogs.</p>
+        <p><strong>Data Deletion:</strong> You can reset today's statistics inside the app's Settings screen or clear all app data via Android system settings or by uninstalling the app.</p>
+      </section>
+
+      <section id="snore-episodes" class="policy-block">
+        <h2>3. Snore Episodes: Count &amp; Duration — Privacy Policy</h2>
+        <p><strong>Microphone &amp; On-Device Audio Processing:</strong> Snore Episodes uses your device microphone during active overnight sleep tracking sessions to detect snoring episodes and measure sound intensity using an embedded on-device TensorFlow Lite model.</p>
+        <p><strong>Zero Cloud Audio Uploads:</strong> Audio processing occurs locally on your device. Recordings and episode charts remain stored locally on your phone unless you explicitly export or share a file yourself.</p>
+        <p><strong>Medical Disclaimer:</strong> Snore Episodes is a personal sleep-awareness tool and is not a medical device or diagnostic substitute.</p>
+      </section>
+
+      <section id="tabula" class="policy-block">
+        <h2>4. Tabula — Privacy Policy</h2>
+        <p><strong>Financial &amp; Receipt Data:</strong> Expense entries, categories, recurring schedules, and receipt scans are stored locally in an on-device SQLite database.</p>
+        <p><strong>Camera, OCR &amp; Voice Input:</strong> Camera/gallery images used for thermal receipt scanning are processed on-device via Google ML Kit Text Recognition. Microphone input for voice expense logging is used solely to transcribe transaction details when initiated by you.</p>
+        <p><strong>Biometric Authentication:</strong> App lock uses Android's system biometric prompt; Calx Labs never accesses or stores raw fingerprint or facial biometric templates.</p>
+        <p><strong>Advertising / Billing (If Enabled):</strong> If optional rewarded ads or Google Play in-app purchases are enabled in a release build, Google AdMob and Google Play Billing may process standard device/advertising identifiers or purchase tokens in accordance with Google's Privacy Policy.</p>
+      </section>
+
+      <section id="contact-privacy" class="policy-block">
+        <h2>5. Your Controls &amp; Contact Information</h2>
+        <p>Because our apps store records locally on your device, you can export (where supported) or permanently delete your data at any time through in-app controls or Android's <em>App Info &rarr; Storage &rarr; Clear Data</em>. For any privacy questions or support requests, contact us at <a href="mailto:support@getcalxlabs.com">support@getcalxlabs.com</a>.</p>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-bottom">
+      <span>&copy; 2026 CALX LABS (OPC) PRIVATE LIMITED. All rights reserved.</span>
+      <a href="index.html">Back to Home</a>
+    </div>
+  </footer>
+</body>
+</html>

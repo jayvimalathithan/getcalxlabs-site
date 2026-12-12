@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tabula — Offline Expense Tracker — Calx Labs (OPC) Private Limited</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../assets/css/style.css" />
+</head>
+<body>
+  <div id="calx-loader" class="loader-overlay" aria-hidden="true">
+    <div class="loader-core">
+      <svg class="loader-svg" viewBox="0 0 120 120" width="84" height="84" fill="none">
+        <path class="fibo-path" d="M60 66 C56 66 54 63 54 60 C54 55 58 51 63 51 C70 51 76 57 76 64 C76 74 68 82 58 82 C44 82 33 71 33 57 C33 40 47 26 64 26 C78 26 90 34 95 45" stroke="#F59E0B" stroke-width="4" stroke-linecap="round" />
+        <path class="arrow-path" d="M74 44 L96 22 M96 22 L80 22 M96 22 L96 38" stroke="#38BDF8" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+      </svg>
+      <div class="loader-brand">TABULA</div>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a href="../index.html" class="brand-lockup">
+        <svg class="brand-logo" viewBox="0 0 64 64" width="38" height="38" fill="none">
+          <rect x="3" y="3" width="58" height="58" rx="16" fill="#0F172A" stroke="#38BDF8" stroke-width="2.5" />
+          <path d="M31 35 C29 35 28 33.5 28 31.5 C28 28.5 30.5 26 33.5 26 C38 26 41.5 29.5 41.5 34 C41.5 40 36.5 45 30.5 45 C22 45 15.5 38 15.5 29.5 C15.5 19.5 23.5 11.5 33.5 11.5 C41 11.5 47.5 15.5 50.5 21.5" stroke="#38BDF8" stroke-width="3" stroke-linecap="round" />
+          <path d="M38 24 L51 11 M51 11 L41.5 11 M51 11 L51 20.5" stroke="#F59E0B" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+        </svg>
+        <div class="brand-text">
+          <span class="brand-title">CALX LABS</span>
+          <span class="brand-sub">(OPC) PRIVATE LIMITED</span>
+        </div>
+      </a>
+      <button class="nav-toggle" aria-label="Toggle Menu" aria-expanded="false"><span></span><span></span><span></span></button>
+      <nav class="site-nav" id="siteNav">
+        <a href="../index.html">Home</a>
+        <div class="nav-dropdown">
+          <button class="nav-drop-btn" type="button">Products <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M6 9l6 6 6-6"/></svg></button>
+          <div class="nav-drop-menu">
+            <a href="reel_counter.html"><strong>Reel Counter</strong><span>Short-form friction &amp; screen awareness</span></a>
+            <a href="snore_episodes.html"><strong>Snore Episodes</strong><span>On-device overnight acoustic snore tracker</span></a>
+            <a href="tabula.html"><strong>Tabula</strong><span>Offline-first expense &amp; receipt OCR tracker</span></a>
+          </div>
+        </div>
+        <a href="../privacy.html#tabula">Privacy Policy</a>
+        <a href="../index.html#contact" class="nav-cta">Support</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="product-detail-page">
+    <section class="product-hero">
+      <div class="container product-hero-grid">
+        <div data-reveal>
+          <a href="../index.html#products" class="back-crumb">&larr; All Products</a>
+          <span class="eyebrow">PERSONAL FINANCE &amp; PRODUCTIVITY</span>
+          <h1>Tabula</h1>
+          <p class="hero-lead">
+            Fast, private personal expense tracking with zero cloud sync required. Log transactions in seconds via offline thermal receipt OCR or natural voice entry, secured behind device biometrics.
+          </p>
+          <div class="hero-actions">
+            <a href="../privacy.html#tabula" class="btn btn-primary">Read App Privacy Policy</a>
+            <a href="#gallery" class="btn btn-ghost">Browse Screenshots</a>
+          </div>
+        </div>
+        <div class="feature-summary-card" data-reveal>
+          <h3>Core Capabilities</h3>
+          <ul class="check-list">
+            <li>On-device ML Kit thermal receipt OCR scanning</li>
+            <li>Quick natural-language voice expense logging</li>
+            <li>Recurring transaction schedules &amp; local notifications</li>
+            <li>Biometric fingerprint/face lock protection</li>
+            <li>Full CSV backup/restore and PDF/Excel spending reports</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="gallery" class="section">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <span class="eyebrow">APP INTERFACE</span>
+          <h2>Tabula Screenshots</h2>
+          <p>Click any screenshot to inspect full screen.</p>
+        </div>
+        <div class="screenshot-grid" data-gallery="Tabula_Screenshots" data-count="12"></div>
+      </div>
+    </section>
+  </main>
+
+  <div class="lightbox" id="lightbox" aria-hidden="true">
+    <button class="lightbox-close" id="lightboxClose" aria-label="Close">&times;</button>
+    <img id="lightboxImg" src="" alt="Expanded app screenshot" />
+  </div>
+
+  <footer class="site-footer">
+    <div class="container footer-bottom">
+      <span>&copy; 2026 CALX LABS (OPC) PRIVATE LIMITED.</span>
+      <a href="../privacy.html#tabula">Tabula Privacy Policy</a>
+    </div>
+  </footer>
+  <script src="../assets/js/main.js"></script>
+</body>
+</html>

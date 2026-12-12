@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Calx Labs (OPC) Private Limited</title>
+  <meta name="description" content="Calx Labs (OPC) Private Limited builds privacy-first mobile utilities and precision software including Reel Counter, Snore Episodes, and Tabula." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+  <!-- Animated Fibonacci Spiral Loader -->
+  <div id="calx-loader" class="loader-overlay" aria-hidden="true">
+    <div class="loader-core">
+      <svg class="loader-svg" viewBox="0 0 120 120" width="96" height="96" fill="none">
+        <defs>
+          <linearGradient id="calxGradLoader" x1="12" y1="108" x2="108" y2="12" gradientUnits="userSpaceOnUse">
+            <stop offset="0%" stop-color="#38BDF8" />
+            <stop offset="50%" stop-color="#6366F1" />
+            <stop offset="100%" stop-color="#F59E0B" />
+          </linearGradient>
+        </defs>
+        <circle cx="60" cy="60" r="52" stroke="rgba(255,255,255,0.08)" stroke-width="2" />
+        <path class="fibo-path" d="M60 66 C56 66 54 63 54 60 C54 55 58 51 63 51 C70 51 76 57 76 64 C76 74 68 82 58 82 C44 82 33 71 33 57 C33 40 47 26 64 26 C78 26 90 34 95 45" stroke="url(#calxGradLoader)" stroke-width="4" stroke-linecap="round" />
+        <path class="arrow-path" d="M74 44 L96 22 M96 22 L80 22 M96 22 L96 38" stroke="#F59E0B" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+      </svg>
+      <div class="loader-brand">CALX LABS</div>
+      <div class="loader-bar"><span></span></div>
+    </div>
+  </div>
+
+  <!-- Navigation -->
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a href="index.html" class="brand-lockup" aria-label="Calx Labs Home">
+        <svg class="brand-logo" viewBox="0 0 64 64" width="40" height="40" fill="none">
+          <defs>
+            <linearGradient id="calxLogoGrad" x1="6" y1="58" x2="58" y2="6" gradientUnits="userSpaceOnUse">
+              <stop offset="0%" stop-color="#38BDF8" />
+              <stop offset="55%" stop-color="#6366F1" />
+              <stop offset="100%" stop-color="#F59E0B" />
+            </linearGradient>
+          </defs>
+          <rect x="3" y="3" width="58" height="58" rx="16" fill="#0F172A" stroke="url(#calxLogoGrad)" stroke-width="2.5" />
+          <!-- Golden Spiral -->
+          <path d="M31 35 C29 35 28 33.5 28 31.5 C28 28.5 30.5 26 33.5 26 C38 26 41.5 29.5 41.5 34 C41.5 40 36.5 45 30.5 45 C22 45 15.5 38 15.5 29.5 C15.5 19.5 23.5 11.5 33.5 11.5 C41 11.5 47.5 15.5 50.5 21.5" stroke="url(#calxLogoGrad)" stroke-width="3" stroke-linecap="round" />
+          <!-- Upward Growth Arrow -->
+          <path d="M38 24 L51 11 M51 11 L41.5 11 M51 11 L51 20.5" stroke="#F59E0B" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+        </svg>
+        <div class="brand-text">
+          <span class="brand-title">CALX LABS</span>
+          <span class="brand-sub">(OPC) PRIVATE LIMITED</span>
+        </div>
+      </a>
+
+      <button class="nav-toggle" aria-label="Toggle Menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="site-nav" id="siteNav">
+        <a href="#home">Home</a>
+        <div class="nav-dropdown">
+          <button class="nav-drop-btn" type="button">
+            Products
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M6 9l6 6 6-6"/></svg>
+          </button>
+          <div class="nav-drop-menu">
+            <a href="products/reel_counter.html">
+              <strong>Reel Counter</strong>
+              <span>Short-form friction &amp; screen awareness</span>
+            </a>
+            <a href="products/snore_episodes.html">
+              <strong>Snore Episodes</strong>
+              <span>On-device overnight acoustic snore tracker</span>
+            </a>
+            <a href="products/tabula.html">
+              <strong>Tabula</strong>
+              <span>Offline-first expense &amp; receipt OCR tracker</span>
+            </a>
+          </div>
+        </div>
+        <a href="#about">About</a>
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="#contact" class="nav-cta">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="home">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="hero-glow hero-glow-1"></div>
+      <div class="hero-glow hero-glow-2"></div>
+      <div class="container hero-grid">
+        <div class="hero-copy" data-reveal>
+          <div class="pill-badge">
+            <span class="pulse-dot"></span>
+             Calx Labs • Chennai, India
+          </div>
+          <h1>Focused, offline-first software built for clarity &amp; control.</h1>
+          <p class="hero-lead">
+            <strong>CALX LABS (OPC) PRIVATE LIMITED</strong> designs lightweight, high-utility mobile apps and backend systems that respect your time, battery, and privacy—processing data locally on your device without bloat.
+          </p>
+          <div class="hero-actions">
+            <a href="#products" class="btn btn-primary">Explore Our Products</a>
+            <a href="privacy.html" class="btn btn-ghost">Privacy &amp; Data Standards</a>
+          </div>
+          <div class="hero-metrics">
+            <div class="metric-item">
+              <strong>3</strong>
+              <span>Active Mobile Products</span>
+            </div>
+            <div class="metric-item">
+              <strong>100%</strong>
+              <span>On-Device Core Processing</span>
+            </div>
+            <div class="metric-item">
+              <strong>Zero</strong>
+              <span>Unnecessary Cloud Tracking</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual" data-reveal>
+          <div class="orb-card">
+            <svg class="hero-emblem" viewBox="0 0 240 240" width="220" height="220" fill="none">
+              <defs>
+                <linearGradient id="heroSpiralGrad" x1="25" y1="215" x2="215" y2="25" gradientUnits="userSpaceOnUse">
+                  <stop offset="0%" stop-color="#38BDF8" />
+                  <stop offset="50%" stop-color="#6366F1" />
+                  <stop offset="100%" stop-color="#F59E0B" />
+                </linearGradient>
+              </defs>
+              <circle cx="120" cy="120" r="102" stroke="rgba(148,163,184,0.16)" stroke-width="1.5" stroke-dasharray="6 6" class="spin-slow" />
+              <circle cx="120" cy="120" r="78" stroke="rgba(56,189,248,0.22)" stroke-width="1.5" />
+              <!-- Fibonacci Spiral -->
+              <path d="M118 132 C110 132 105 126 105 119 C105 108 114 99 125 99 C141 99 154 112 154 128 C154 150 136 168 114 168 C84 168 60 144 60 114 C60 76 91 45 129 45 C158 45 182 61 193 85" stroke="url(#heroSpiralGrad)" stroke-width="6.5" stroke-linecap="round" />
+              <!-- Upward Trajectory Arrow -->
+              <path d="M146 92 L195 43 M195 43 L161 43 M195 43 L195 77" stroke="#F59E0B" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+            <div class="orb-caption">
+              <span class="orb-tag">φ = 1.618 • CALX ARCHITECTURE</span>
+              <p>Compound efficiency through mathematical simplicity.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Products Showcase -->
+    <section id="products" class="section">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <span class="eyebrow">OUR PRODUCTS</span>
+          <h2>Tools engineered to solve real daily friction</h2>
+          <p>Each application is built with clean native performance, local-first SQLite storage, and transparent permissions.</p>
+        </div>
+
+        <div class="product-grid">
+          <!-- Product 1: Reel Counter -->
+          <article class="product-card" data-reveal>
+            <div class="product-thumb">
+              <img src="assets/screenshots/ReelCounter_screenshots/1.jpeg" alt="Reel Counter app dashboard screenshot" loading="lazy" />
+              <span class="status-pill">Digital Wellbeing</span>
+            </div>
+            <div class="product-body">
+              <h3>Reel Counter</h3>
+              <p>Tracks short-form video consumption across YouTube Shorts, Instagram Reels, and social feeds with floating counters, session timers, and intentional unlock challenges.</p>
+              <ul class="tag-list">
+                <li>Live Overlay Counter</li>
+                <li>Shorts Blocker</li>
+                <li>Local SQLite</li>
+              </ul>
+              <div class="card-footer">
+                <a href="products/reel_counter.html" class="btn btn-primary btn-sm">View Product &amp; Screens</a>
+                <a href="privacy.html#reel-counter" class="text-link">Privacy</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Product 2: Snore Episodes -->
+          <article class="product-card" data-reveal>
+            <div class="product-thumb">
+              <img src="assets/screenshots/SnoreEpisodes_Screenshots/1.jpeg" alt="Snore Episodes overnight chart screenshot" loading="lazy" />
+              <span class="status-pill">Sleep Acoustics</span>
+            </div>
+            <div class="product-body">
+              <h3>Snore Episodes: Count &amp; Duration</h3>
+              <p>Runs on-device acoustic classification overnight using TensorFlow Lite to detect snoring episodes, chart intensity timelines, and summarize sleep audio locally.</p>
+              <ul class="tag-list">
+                <li>On-Device ML</li>
+                <li>Intensity Charts</li>
+                <li>Offline Audio</li>
+              </ul>
+              <div class="card-footer">
+                <a href="products/snore_episodes.html" class="btn btn-primary btn-sm">View Product &amp; Screens</a>
+                <a href="privacy.html#snore-episodes" class="text-link">Privacy</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Product 3: Tabula -->
+          <article class="product-card" data-reveal>
+            <div class="product-thumb">
+              <img src="assets/screenshots/Tabula_Screenshots/1.jpeg" alt="Tabula offline expense tracker screenshot" loading="lazy" />
+              <span class="status-pill">Personal Finance</span>
+            </div>
+            <div class="product-body">
+              <h3>Tabula</h3>
+              <p>An offline-first personal expense tracker with offline receipt OCR, quick voice-assisted entry, recurring reminders, biometric lock, and portable CSV/PDF backups.</p>
+              <ul class="tag-list">
+                <li>Offline Receipt OCR</li>
+                <li>Biometric Lock</li>
+                <li>CSV &amp; PDF Reports</li>
+              </ul>
+              <div class="card-footer">
+                <a href="products/tabula.html" class="btn btn-primary btn-sm">View Product &amp; Screens</a>
+                <a href="privacy.html#tabula" class="text-link">Privacy</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Engineering Principles & About -->
+    <section id="about" class="section section-alt">
+      <div class="container about-grid">
+        <div class="about-copy" data-reveal>
+          <span class="eyebrow">ABOUT CALX LABS</span>
+          <h2>Software craft without cloud clutter</h2>
+          <p>
+            <strong>CALX LABS (OPC) PRIVATE LIMITED</strong> is an independent software engineering studio incorporated in India and headquartered in Chennai, Tamil Nadu. We build practical consumer utilities and scalable software systems rooted in clean architecture.
+          </p>
+          <p>
+            Every app we publish follows three strict engineering defaults: <strong>local-first storage</strong> so your habits, sleep audio, and expenses stay on your phone; <strong>minimal permissions</strong> explained in plain English; and <strong>fast, battery-conscious native execution</strong>.
+          </p>
+          <div class="entity-box">
+            <div><strong>Legal Entity:</strong> CALX LABS (OPC) PRIVATE LIMITED</div>
+            <div><strong>Corporate Identity Number (CIN):</strong> U62011TN2026OPC200116</div>
+            <div><strong>Registered Office:</strong> C8, Nest Craft, Karanai Main Road, Arasankazhani, Sithalapakkam, Chennai, Tamil Nadu 600126, India</div>
+          </div>
+        </div>
+
+        <div class="pillars-grid" data-reveal>
+          <div class="pillar-card">
+            <div class="pillar-num">01</div>
+            <h4>Offline-First by Default</h4>
+            <p>Core tracking, acoustic inference, and OCR run locally on-device so apps work reliably even in airplane mode.</p>
+          </div>
+          <div class="pillar-card">
+            <div class="pillar-num">02</div>
+            <h4>Explicit Permission Hygiene</h4>
+            <p>Sensitive Android capabilities like Accessibility Service or Microphone access are used strictly for the user-facing feature.</p>
+          </div>
+          <div class="pillar-card">
+            <div class="pillar-num">03</div>
+            <h4>User-Owned Data Portability</h4>
+            <p>Clear one-tap data resets and local CSV/file exports ensure you remain in complete control of your records.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section">
+      <div class="container">
+        <div class="contact-banner" data-reveal>
+          <div>
+            <span class="eyebrow">SUPPORT &amp; INQUIRIES</span>
+            <h2>Need app support or want to connect?</h2>
+            <p>Reach out for product feedback, bug reports, data/privacy requests, or software inquiries.</p>
+            <div class="contact-meta">
+              <a href="mailto:getcalxlabs@gmail.com" class="contact-chip">getcalxlabs@gmail.com</a>
+              <span class="contact-chip">Sithalapakkam, Chennai 600126, TN, India</span>
+            </div>
+          </div>
+          <form class="contact-form" id="contactForm">
+            <input type="text" name="name" placeholder="Your Name" required />
+            <input type="email" name="email" placeholder="Your Email" required />
+            <select name="product">
+              <option value="General">General Inquiry</option>
+              <option value="Reel Counter">Reel Counter Support</option>
+              <option value="Snore Episodes">Snore Episodes Support</option>
+              <option value="Tabula">Tabula Support</option>
+            </select>
+            <textarea name="message" rows="3" placeholder="How can we help?" required></textarea>
+            <button type="submit" class="btn btn-primary">Send Message</button>
+            <p class="form-note" id="formStatus"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <div class="footer-brand">CALX LABS (OPC) PRIVATE LIMITED</div>
+        <p class="footer-addr">C8, Nest Craft, Karanai Main Road, Arasankazhani, Sithalapakkam, Chennai, Tamil Nadu 600126, India</p>
+      </div>
+      <div class="footer-links">
+        <a href="products/reel_counter.html">Reel Counter</a>
+        <a href="products/snore_episodes.html">Snore Episodes</a>
+        <a href="products/tabula.html">Tabula</a>
+        <a href="privacy.html">Privacy Policy</a>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span>&copy; 2026 CALX LABS (OPC) PRIVATE LIMITED. All rights reserved.</span>
+      <span>getcalxlabs.com</span>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
