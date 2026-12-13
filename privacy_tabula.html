@@ -3,70 +3,192 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Privacy Policy — Tabula | Calx Labs (OPC) Private Limited</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="/assets/css/style.css" />
+  <title>Privacy Policy - Tabula Expense App | Calx Labs</title>
+  <style>
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.65;
+      color: #1f2937;
+      background-color: #f9fafb;
+      margin: 0;
+      padding: 24px 16px;
+    }
+    .container {
+      max-width: 820px;
+      margin: 0 auto;
+      background: #ffffff;
+      padding: 36px 32px;
+      border-radius: 12px;
+      box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+    }
+    h1 {
+      font-size: 1.85rem;
+      margin-top: 0;
+      margin-bottom: 12px;
+      color: #111827;
+    }
+    h2 {
+      font-size: 1.2rem;
+      margin-top: 28px;
+      margin-bottom: 10px;
+      color: #111827;
+      border-bottom: 1px solid #e5e7eb;
+      padding-bottom: 6px;
+    }
+    .meta {
+      background: #f3f4f6;
+      padding: 14px 16px;
+      border-radius: 8px;
+      margin-bottom: 24px;
+      font-size: 0.95rem;
+    }
+    .meta p {
+      margin: 4px 0;
+    }
+    ul {
+      padding-left: 22px;
+    }
+    li {
+      margin-bottom: 10px;
+    }
+    a {
+      color: #2563eb;
+      text-decoration: none;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+    code {
+      background: #f3f4f6;
+      padding: 2px 6px;
+      border-radius: 4px;
+      font-size: 0.9em;
+    }
+    footer {
+      margin-top: 36px;
+      padding-top: 16px;
+      border-top: 1px solid #e5e7eb;
+      font-size: 0.9rem;
+      color: #6b7280;
+    }
+  </style>
 </head>
 <body>
-  <header class="site-header">
-    <div class="container nav-wrap">
-      <a href="/index.html" class="brand-lockup" aria-label="Calx Labs Home">
-        <div data-calx-logo="badge"></div>
-        <div class="brand-text">
-          <span class="brand-title">CALX LABS</span>
-          <span class="brand-sub">(OPC) PRIVATE LIMITED</span>
-        </div>
-      </a>
-      <button class="nav-toggle" aria-label="Toggle Menu" aria-expanded="false"><span></span><span></span><span></span></button>
-      <nav class="site-nav" id="siteNav">
-        <a href="/index.html">Home</a>
-        <a href="/products/tabula.html">Tabula</a>
-        <a href="/privacy_reel_counter.html">Reel Privacy</a>
-        <a href="/privacy_snore_episodes.html">Snore Privacy</a>
-      </nav>
+  <div class="container">
+    <h1>Privacy Policy for Tabula Expense App</h1>
+
+    <div class="meta">
+      <p><strong>Effective Date:</strong> December 13, 2026</p>
+      <p><strong>Developer:</strong> Calx Labs (OPC) Private Limited</p>
+      <p><strong>Package Name:</strong> <code>com.calxlabs.tabula</code></p>
+      <p><strong>Website:</strong> <a href="https://getcalxlabs.com">https://getcalxlabs.com</a></p>
     </div>
-  </header>
 
-  <main class="legal-page">
-    <div class="container legal-container">
-      <span class="eyebrow">APP PRIVACY POLICY • TABULA</span>
-      <h1>Privacy Policy — Tabula</h1>
-      <p class="legal-meta">
-        Effective Date: December 2026 • Publisher: <strong>CALX LABS (OPC) PRIVATE LIMITED</strong>, C8, Nest Craft, Karanai Main Road, Arasankazhani, Sithalapakkam, Chennai, Tamil Nadu 600126, India.
-      </p>
+    <h2>1. Introduction</h2>
+    <p>
+      Calx Labs (OPC) Private Limited ("we," "our," or "us") operates the <strong>Tabula Expense App</strong> (the "App").
+      This Privacy Policy explains how your information is handled when you use our mobile application. We built Tabula
+      with an <strong>offline-first</strong> architecture—your personal financial records belong strictly to you and remain
+      on your device.
+    </p>
 
-      <section class="policy-block">
-        <h2>1. Expense &amp; Receipt Records</h2>
-        <p>
-          Tabula stores your expense entries, categories, recurring reminders, and receipt scans on your device. We do not sell personal financial or expense information.
-        </p>
-      </section>
+    <h2>2. Information Collection and Storage</h2>
+    <ul>
+      <li>
+        <strong>Financial &amp; Transaction Data:</strong> All expenses, income records, transfers, categories, recurring
+        schedules, and payment methods you enter (manually, via voice/NLP parsing, or via receipt OCR scanning) are stored
+        <strong>exclusively locally</strong> on your device using an internal SQLite database. We do not transmit, upload,
+        sync, or store your financial transactions on any external servers or cloud databases.
+      </li>
+      <li>
+        <strong>Backups &amp; Exports:</strong> When you choose to export your database (CSV backups) or financial reports
+        (PDF, Excel, CSV), the files are generated locally and saved directly to your device’s local storage
+        (<code>Downloads/TabulaExpense</code> or <code>Downloads/TabulaReport</code>). You retain full control over these
+        files.
+      </li>
+    </ul>
 
-      <section class="policy-block">
-        <h2>2. Receipt Scanning, Voice Entry &amp; App Lock</h2>
-        <p>
-          Camera or image selection for receipt reading and microphone input for voice entry are used only when you initiate those actions to log expenses. When biometric app lock is enabled, authentication is handled by your device's operating system.
-        </p>
-      </section>
+    <h2>3. Device Permissions We Use</h2>
+    <p>To provide core offline features, the App may request the following permissions on your device:</p>
+    <ul>
+      <li>
+        <strong>Biometric / Device Credentials (<code>USE_BIOMETRIC</code>):</strong> Used solely to authenticate you locally
+        via fingerprint, face unlock, or device PIN when opening the App or returning after the background grace period.
+        Biometric data is processed entirely by your device's operating system; the App never accesses or stores raw
+        biometric signatures.
+      </li>
+      <li>
+        <strong>Microphone (<code>RECORD_AUDIO</code>):</strong> Used only when you actively trigger voice input to parse
+        spoken transactions. Speech-to-text processing occurs via your device's local/OS speech recognition engine, and
+        audio is not recorded or stored by us.
+      </li>
+      <li>
+        <strong>Camera &amp; Storage / Photos:</strong> Used when you scan receipts for local Optical Character
+        Recognition (OCR) text extraction or when saving and importing backup CSVs and financial reports. OCR processing
+        runs locally on your device via Google ML Kit.
+      </li>
+      <li>
+        <strong>Notifications &amp; Exact Alarms (<code>POST_NOTIFICATIONS</code>, <code>SCHEDULE_EXACT_ALARM</code>):</strong>
+        Used locally on your device to alert you about upcoming credit card bill due dates and pending recurring
+        transactions.
+      </li>
+    </ul>
 
-      <section class="policy-block">
-        <h2>3. Exports, Optional Services &amp; Contact</h2>
-        <p>
-          You can export reports or backups and remove app data whenever you wish. If optional ads or in-app purchases are active in a release, third-party platform services (such as Google Play) operate under their own privacy policies. Contact us at <a href="mailto:getcalxlabs@gmail.com">getcalxlabs@gmail.com</a> with any questions.
-        </p>
-      </section>
-    </div>
-  </main>
+    <h2>4. Third-Party Services (Ads &amp; In-App Purchases)</h2>
+    <p>
+      While your financial data stays offline, the App integrates standard third-party SDKs to support free access and
+      premium upgrades:
+    </p>
+    <ul>
+      <li>
+        <strong>Google AdMob:</strong> Used to display rewarded video advertisements for free-tier access sessions. AdMob
+        may collect device identifiers (such as the Advertising ID), IP address, and general diagnostic data to serve and
+        measure ads in accordance with Google’s Privacy Policy.
+      </li>
+      <li>
+        <strong>RevenueCat &amp; Google Play Billing:</strong> Used to process and verify Lifetime Premium in-app
+        purchases. All payment processing is handled securely by Google Play. We do not receive or store your credit card
+        or banking details.
+      </li>
+    </ul>
 
-  <footer class="site-footer">
-    <div class="container footer-bottom">
-      <span>&copy; 2026 CALX LABS (OPC) PRIVATE LIMITED. All rights reserved.</span>
-      <a href="/products/tabula.html">Back to Tabula</a>
-    </div>
-  </footer>
+    <h2>5. Data Security and Retention</h2>
+    <p>Because all financial records reside locally on your device:</p>
+    <ul>
+      <li>
+        You are responsible for maintaining the security of your device and any backup files exported to your
+        <code>Downloads</code> folder.
+      </li>
+      <li>
+        Uninstalling the App will permanently delete the local SQLite database unless you have previously exported a CSV
+        backup.
+      </li>
+    </ul>
 
-  <script src="/assets/js/site.js"></script>
+    <h2>6. Children’s Privacy</h2>
+    <p>
+      The App is not intended for use by children under the age of 13. We do not knowingly collect personal information
+      from children.
+    </p>
+
+    <h2>7. Changes to This Privacy Policy</h2>
+    <p>
+      We may update this Privacy Policy from time to time. Any changes will be posted on this page with an updated
+      effective date.
+    </p>
+
+    <h2>8. Contact Us</h2>
+    <p>
+      If you have any questions or concerns regarding this Privacy Policy or the Tabula Expense App, please contact us:
+    </p>
+    <ul>
+      <li><strong>Developer:</strong> Calx Labs (OPC) Private Limited</li>
+      <li><strong>Website:</strong> <a href="https://getcalxlabs.com">https://getcalxlabs.com</a></li>
+    </ul>
+
+    <footer>
+      &copy; 2026 Calx Labs (OPC) Private Limited. All rights reserved.
+    </footer>
+  </div>
 </body>
 </html>
