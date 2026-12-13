@@ -5,3 +5,4 @@
 __MACOSX/
 **/__MACOSX/
 *.log
+.DS_Store
